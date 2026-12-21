@@ -1,0 +1,15 @@
+# Crystal Cabins (Crystal Portable Cabins)
+
+> Portable cabin manufacturer incorporated in 2013, with its own manufacturing unit in Mumbai and Navi Mumbai. Standard container sizes (20 ft, 40 ft) and custom sizes, delivered across India.
+
+Contact: call or WhatsApp +91 7715039900, email info@crystalportablecabins.in
+
+## Pages
+- [Home](https://www.crystalportablecabins.in/): overview, projects and FAQs
+- [About](https://www.crystalportablecabins.in/about.html): company, leadership, registrations
+- [Products](https://www.crystalportablecabins.in/product.html): 13 cabin types
+- [Services](https://www.crystalportablecabins.in/service.html): fabrication, fit-out, transport, repair
+- [Contact](https://www.crystalportablecabins.in/contact.html): enquiry form, address, map
+
+## More detail
+- [Full text](https://www.crystalportablecabins.in/llms-full.txt)
