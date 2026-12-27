@@ -824,94 +824,236 @@ footer p a {
 }
 
 .fl svg {
-            width: 22px;
-            height: 22px;
-            fill: currentColor;
-            flex: none
-        }
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+    flex: none
+}
 
-        .fl svg {
-            width: 30px;
-            height: 30px;
-            filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .35))
-        }
+.fl svg {
+    width: 30px;
+    height: 30px;
+    filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .35))
+}
 
-        /* Footer */
-        footer {
-            background: var(--n);
-            color: #d9d9d9;
-            padding: 46px 0 20px;
-            border-top: 5px solid;
-            border-image: var(--g) 1;
-            font-size: .93rem
-        }
+/* Footer */
+footer {
+    background: var(--n);
+    color: #d9d9d9;
+    padding: 46px 0 20px;
+    border-top: 5px solid;
+    border-image: var(--g) 1;
+    font-size: .93rem
+}
 
-        footer .w {
-            display: grid;
-            grid-template-columns: 1.4fr 1fr 1.3fr;
-            gap: 28px 32px
-        }
+footer .w {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.3fr;
+    gap: 28px 32px
+}
 
-        footer .w>* {
-            min-width: 0
-        }
+footer .w>* {
+    min-width: 0
+}
 
-        footer h3 {
-            color: #fcb100;
-            margin: 0 0 10px
-        }
+footer h3 {
+    color: #fcb100;
+    margin: 0 0 10px
+}
 
-        footer ul {
-            display: block
-        }
+footer ul {
+    display: block
+}
 
-        footer li a {
-            display: inline-block;
-            padding: 5px 0
-        }
+footer li a {
+    display: inline-block;
+    padding: 5px 0
+}
 
-        footer address {
-            font-style: normal;
-            overflow-wrap: anywhere
-        }
+footer address {
+    font-style: normal;
+    overflow-wrap: anywhere
+}
 
-        footer address p+p {
-            margin-top: 8px
-        }
+footer address p+p {
+    margin-top: 8px
+}
 
-        footer a:hover {
-            color: #fcb100
-        }
+footer a:hover {
+    color: #fcb100
+}
 
-        .fb {
-            width: min(1160px, 100% - 32px);
-            margin: 28px auto 0;
-            padding-top: 16px;
-            border-top: 1px solid #3a3a3a;
-            font-size: .82rem
-        }
+.fb {
+    width: min(1160px, 100% - 32px);
+    margin: 28px auto 0;
+    padding-top: 16px;
+    border-top: 1px solid #3a3a3a;
+    font-size: .82rem
+}
 
-        @media(max-width:900px) {
-            footer .w {
-                grid-template-columns: 1fr 1fr
-            }
+@media(max-width:900px) {
+    footer .w {
+        grid-template-columns: 1fr 1fr
+    }
 
-            footer .fc-brand {
-                grid-column: 1 / -1
-            }
-        }
+    footer .fc-brand {
+        grid-column: 1 / -1
+    }
+}
 
-        @media(max-width:560px) {
-            footer {
-                padding: 38px 0 112px
-            }
+@media(max-width:560px) {
+    footer {
+        padding: 38px 0 112px
+    }
 
-            footer .w {
-                grid-template-columns: 1fr;
-                gap: 24px
-            }
+    footer .w {
+        grid-template-columns: 1fr;
+        gap: 24px
+    }
 
-            footer li a {
-                padding: 11px 0
-            }
-        }
+    footer li a {
+        padding: 11px 0
+    }
+}
+
+/* Footer social icons */
+footer .social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px
+}
+
+footer .social a {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid #4a4a4a;
+    border-radius: 50%;
+    color: #fff;
+    transition: transform .2s, background-color .2s, border-color .2s
+}
+
+footer .social svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor
+}
+
+footer .social a:hover,
+footer .social a:focus-visible {
+    background: var(--g);
+    border-color: transparent;
+    color: #1a1a1a;
+    transform: translateY(-3px)
+}
+
+@media(prefers-reduced-motion:reduce) {
+    footer .social a {
+        transition: none
+    }
+}
+
+ #clients .cl-box {
+     overflow: hidden;
+     margin-top: 20px;
+     padding: 6px 0;
+     -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+     mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)
+ }
+
+ #clients .cl-track {
+     display: flex;
+     width: max-content;
+     animation: cl-scroll 45s linear infinite
+ }
+
+ #clients .cl-group {
+     display: flex;
+     gap: 20px;
+     padding-right: 20px;
+     list-style: none
+ }
+
+ #clients .cl-group li {
+     display: grid;
+     place-items: center;
+     width: 180px;
+     height: 110px;
+     padding: 12px;
+     background: #fff;
+     border: 1px solid #f0e0c0;
+     border-radius: 12px
+ }
+
+ #clients .cl-group img {
+     width: 100%;
+     height: 84px;
+     object-fit: contain
+ }
+
+ #clients .cl-box:hover .cl-track,
+ #clients .cl-pause:checked~.cl-box .cl-track {
+     animation-play-state: paused
+ }
+
+ #clients .cl-pause {
+     margin-right: 6px;
+     accent-color: #ea4516
+ }
+
+ #clients label {
+     font-size: .85rem;
+     color: #5c5c5c;
+     cursor: pointer
+ }
+
+ @keyframes cl-scroll {
+     to {
+         transform: translateX(-50%)
+     }
+ }
+
+ @media (max-width: 560px) {
+     #clients .cl-group {
+         gap: 12px;
+         padding-right: 12px
+     }
+
+     #clients .cl-group li {
+         width: 140px;
+         height: 90px;
+         padding: 10px
+     }
+
+     #clients .cl-group img {
+         height: 68px
+     }
+ }
+
+ @media (prefers-reduced-motion: reduce) {
+     #clients .cl-box {
+         -webkit-mask-image: none;
+         mask-image: none
+     }
+
+     #clients .cl-track {
+         width: auto;
+         animation: none
+     }
+
+     #clients .cl-group {
+         flex-wrap: wrap;
+         justify-content: center;
+         width: 100%;
+         padding: 0
+     }
+
+     #clients .cl-copy,
+     #clients .cl-pause,
+     #clients label {
+         display: none
+     }
+ }

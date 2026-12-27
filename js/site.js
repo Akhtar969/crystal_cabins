@@ -6,4 +6,4 @@ v=d.email.value.trim();ok=er(d.email,!v||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?''
 ok=er(d.message,d.message.value.trim()?'':'Please describe your requirement.')&&ok;
 if(!ok){st.className='bad';st.textContent='Please correct the highlighted fields.';return}
 var m='Enquiry for Crystal Cabins\nName: '+d.name.value.trim()+'\nPhone: '+d.phone.value.trim()+'\nEmail: '+(d.email.value.trim()||'-')+'\nCabin type: '+d.product.value+'\nCity/State: '+(d.city.value.trim()||'-')+'\nRequirement: '+d.message.value.trim();
-st.className='ok';st.textContent='Thank you. WhatsApp is opening so you can send your enquiry. You can also call 7715039900.';window.open('https://wa.me/917715039900?text='+encodeURIComponent(m),'_blank','noopener')})})();
+st.className='ok';st.textContent='Thank you. WhatsApp is opening so you can send your enquiry. You can also call 9022236505.';window.open('https://wa.me/919022236505?text='+encodeURIComponent(m),'_blank','noopener')})})();
